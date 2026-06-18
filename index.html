@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Trang giới thiệu Thorakao - thương hiệu chăm sóc tóc thiên nhiên Việt Nam với dầu gội hoa bưởi, bồ kết và serum dưỡng tóc." />
+  <title>Thorakao | Chăm Sóc Mái Tóc Việt Từ Thiên Nhiên</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            la: { 50:'#f6fae9',100:'#e8f2bf',200:'#d3e57f',300:'#b9d246',500:'#8eaf22',600:'#6f8d19',700:'#526a16' },
+            den: '#151812', kem: '#fff8e7', vang: '#f1c84d', nau: '#7b4b2a'
+          },
+          fontFamily: {
+            sans: ['Be Vietnam Pro','system-ui','sans-serif'],
+            display: ['Playfair Display','Be Vietnam Pro','serif']
+          },
+          boxShadow: {
+            soft:'0 22px 70px rgba(21,24,18,.13)',
+            strong:'0 32px 95px rgba(21,24,18,.22)',
+            green:'0 25px 80px rgba(142,175,34,.28)'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background:#fff8e7; color:#151812; }
+    .fade-up { opacity:0; transform:translateY(34px); transition:opacity .85s ease, transform .85s ease; }
+    .fade-up.is-visible { opacity:1; transform:translateY(0); }
+    .label { letter-spacing:.24em; }
+    .official-product { filter: drop-shadow(0 28px 24px rgba(21,24,18,.22)); }
+    .pattern:before { content:""; position:absolute; inset:0; opacity:.07; pointer-events:none; background-image:radial-gradient(#151812 .7px, transparent .7px); background-size:17px 17px; }
+    .float { animation: float 7s ease-in-out infinite; }
+    .float2 { animation: float 8.5s ease-in-out 1.2s infinite; }
+    @keyframes float { 0%,100%{ transform:translateY(0) rotate(0deg); } 50%{ transform:translateY(-16px) rotate(2deg); } }
+    .footer-svg { width:18px; height:18px; fill:currentColor; flex:0 0 auto; }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-la-200 selection:text-den">
+  <!--
+    Tài nguyên hình ảnh chính thức từ Thorakao:
+    Logo: https://thorakao.com/wp-content/uploads/2024/03/Logo-Thorakao-Xanh-Ngang-500.png
+    Banner chính thức: https://thorakao.com/wp-content/uploads/2024/02/banner-thorakao.png
+    Trang chủ chính thức: https://thorakao.com/wp-content/uploads/2024/02/teo.png
+    About: https://thorakao.com/wp-content/uploads/2024/02/about4.png
+    Dầu gội hoa bưởi: https://thorakao.com/wp-content/uploads/2024/11/5.png
+    Dầu gội bồ kết: https://thorakao.com/wp-content/uploads/2024/11/1.png
+    Serum tóc bưởi dừa olive: https://thorakao.com/wp-content/uploads/2024/11/92.png
+    Thông tin Thorakao: Bo-cong-thuong.png, Hang-viet-nam-chat-luong.png
+  -->
+
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-la-100 bg-kem/90 backdrop-blur-2xl">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-3.5 lg:px-8" aria-label="Điều hướng chính">
+      <a href="#" class="flex items-center gap-3" aria-label="Trang chủ Thorakao">
+        <img src="https://thorakao.com/wp-content/uploads/2024/03/Logo-Thorakao-Xanh-Ngang-500.png" alt="Logo chính thức Thorakao" class="h-12 w-auto object-contain" />
+      </a>
+      <div class="hidden items-center gap-7 text-[13px] font-extrabold uppercase label text-den/70 lg:flex">
+        <a href="#van-de" class="hover:text-la-700">Nỗi lo</a>
+        <a href="#thuong-hieu" class="hover:text-la-700">Thorakao</a>
+        <a href="#quy-trinh" class="hover:text-la-700">Quy trình</a>
+        <a href="#san-pham" class="hover:text-la-700">Sản phẩm</a>
+        <a href="#cam-nhan" class="hover:text-la-700">Cảm nhận</a>
+      </div>
+      <a href="#san-pham" class="rounded-full bg-la-600 px-6 py-3 text-sm font-black text-white shadow-green transition hover:-translate-y-0.5 hover:bg-la-700">Khám Phá Ngay</a>
+    </nav>
+  </header>
+
+  <main class="pt-20">
+    <section class="pattern relative overflow-hidden bg-[radial-gradient(circle_at_10%_20%,#d3e57f_0,transparent_28%),radial-gradient(circle_at_90%_14%,rgba(241,200,77,.52)_0,transparent_26%),linear-gradient(135deg,#fff8e7_0%,#f6fae9_100%)]">
+      <div class="mx-auto grid min-h-[calc(100vh-80px)] max-w-7xl items-center gap-10 px-5 py-16 lg:grid-cols-[.88fr_1.12fr] lg:px-8">
+        <div class="fade-up relative z-10">
+          <p class="mb-5 inline-flex rounded-full bg-white px-5 py-3 text-xs font-black uppercase label text-la-700 shadow-soft">Thương hiệu Việt từ năm 1961</p>
+          <h1 class="font-display text-5xl font-black leading-[.98] tracking-tight text-den sm:text-6xl lg:text-7xl">Đánh Thức Vẻ Đẹp Tự Nhiên Của Mái Tóc Bạn</h1>
+          <p class="mt-7 max-w-2xl text-xl font-medium leading-9 text-den/74">Giải pháp chăm sóc tóc hoàn hảo từ tinh hoa thiên nhiên Việt Nam, giúp tóc dày, chắc khỏe và óng mượt.</p>
+          <div class="mt-9 flex flex-col gap-4 sm:flex-row">
+            <a href="#san-pham" class="inline-flex items-center justify-center rounded-full bg-den px-8 py-4 text-base font-black text-white shadow-strong transition hover:-translate-y-1 hover:bg-la-700">Khám Phá Ngay <span class="ml-3">→</span></a>
+            <a href="#thuong-hieu" class="inline-flex items-center justify-center rounded-full bg-white px-8 py-4 text-base font-black text-den shadow-soft transition hover:-translate-y-1">Về Thorakao</a>
+          </div>
+          <div class="mt-10 grid max-w-xl grid-cols-3 gap-3">
+            <div class="rounded-[1.5rem] bg-white/92 p-5 text-center shadow-soft"><b class="block font-display text-4xl text-la-700">60+</b><span class="text-xs font-bold text-den/60">năm di sản</span></div>
+            <div class="rounded-[1.5rem] bg-white/92 p-5 text-center shadow-soft"><b class="block font-display text-4xl text-la-700">3</b><span class="text-xs font-bold text-den/60">bước chăm sóc</span></div>
+            <div class="rounded-[1.5rem] bg-white/92 p-5 text-center shadow-soft"><b class="block font-display text-4xl text-la-700">VN</b><span class="text-xs font-bold text-den/60">thảo dược Việt</span></div>
+          </div>
+        </div>
+        <div class="fade-up relative z-10">
+          <div class="float absolute -left-5 top-8 z-20 hidden rounded-[2rem] bg-white px-5 py-4 shadow-strong md:block">
+            <p class="text-xs font-black uppercase label text-la-700">Hình ảnh chính thức</p>
+            <p class="mt-1 text-lg font-black">Từ Thorakao.com</p>
+          </div>
+          <div class="float2 absolute -right-2 bottom-12 z-20 hidden rounded-[2rem] bg-den px-5 py-4 text-white shadow-strong md:block">
+            <p class="text-xs font-black uppercase label text-vang">Trang chủ</p>
+            <p class="mt-1 text-lg font-black">Không dùng ảnh mẫu</p>
+          </div>
+          <div class="relative overflow-hidden rounded-[3.2rem] bg-white p-4 shadow-strong">
+            <img src="https://thorakao.com/wp-content/uploads/2024/02/teo.png" alt="Hình ảnh chủ đạo chính thức trên trang chủ Thorakao" class="h-[520px] w-full rounded-[2.7rem] object-contain object-center bg-[#f4f8e3] lg:h-[620px]" />
+            <div class="absolute inset-x-8 bottom-8 rounded-[2rem] bg-white/88 p-6 backdrop-blur-xl">
+              <p class="font-display text-2xl font-black text-den">Hình ảnh chủ đạo lấy trực tiếp từ trang chủ Thorakao.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="van-de" class="bg-white py-24">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="fade-up mx-auto max-w-4xl text-center">
+          <p class="text-sm font-black uppercase label text-red-600">Vấn đề cần được giải quyết</p>
+          <h2 class="mt-4 font-display text-4xl font-black tracking-tight text-den sm:text-6xl">Hóa Chất Đang Lấy Đi Thanh Xuân Mái Tóc Của Bạn?</h2>
+        </div>
+        <div class="mt-14 grid gap-6 lg:grid-cols-3">
+          <article class="fade-up rounded-[2.4rem] bg-[#fff1ec] p-8 shadow-soft transition hover:-translate-y-2"><div class="mb-6 grid h-16 w-16 place-items-center rounded-2xl bg-red-600 text-white"><svg class="h-8 w-8" viewBox="0 0 576 512" fill="currentColor"><path d="M569.5 440L329.6 24c-18.4-32-64.8-32-83.2 0L6.5 440c-18.4 32 4.6 72 41.6 72h479.8c37 0 60-40 41.6-72zM288 176c13.3 0 24 10.7 24 24v112c0 13.3-10.7 24-24 24s-24-10.7-24-24V200c0-13.3 10.7-24 24-24zm0 224c-17.7 0-32-14.3-32-32s14.3-32 32-32 32 14.3 32 32-14.3 32-32 32z"/></svg></div><h3 class="text-2xl font-black">Tóc gãy rụng tơi tả mỗi khi chải</h3><p class="mt-4 leading-8 text-den/70">Sợi tóc yếu đi từng ngày, khiến bạn lo lắng mỗi khi nhìn thấy tóc rụng trên lược và sàn nhà.</p></article>
+          <article class="fade-up rounded-[2.4rem] bg-[#fff6dd] p-8 shadow-soft transition hover:-translate-y-2"><div class="mb-6 grid h-16 w-16 place-items-center rounded-2xl bg-vang text-den"><svg class="h-8 w-8" viewBox="0 0 512 512" fill="currentColor"><path d="M256 48C141.1 48 48 141.1 48 256s93.1 208 208 208 208-93.1 208-208S370.9 48 256 48zm24 312h-48v-48h48v48zm0-88h-48V144h48v128z"/></svg></div><h3 class="text-2xl font-black">Da đầu ngứa ngáy, nhiều gàu</h3><p class="mt-4 leading-8 text-den/70">Cảm giác khó chịu kéo dài làm bạn mất tập trung, ngại diện đồ tối màu và kém thoải mái khi giao tiếp.</p></article>
+          <article class="fade-up rounded-[2.4rem] bg-la-50 p-8 shadow-soft transition hover:-translate-y-2"><div class="mb-6 grid h-16 w-16 place-items-center rounded-2xl bg-la-600 text-white"><svg class="h-8 w-8" viewBox="0 0 640 512" fill="currentColor"><path d="M537.6 226.6C541.7 215.1 544 202.8 544 190c0-61.9-50.1-112-112-112-20.1 0-39 5.3-55.3 14.6C350.3 47.1 301.1 16 244 16 154.6 16 80.9 83.7 72.4 171.2 29.8 188.3 0 229.8 0 278.4 0 342.2 51.8 394 115.6 394H528c61.9 0 112-50.1 112-112 0-33.8-15-64.1-38.7-84.6-17.4 16.9-39.7 27.8-63.7 29.2z"/></svg></div><h3 class="text-2xl font-black">Tóc khô xơ, mất tự tin khi giao tiếp</h3><p class="mt-4 leading-8 text-den/70">Mái tóc thiếu độ bóng mượt khiến phong thái của bạn bị ảnh hưởng trong những khoảnh khắc quan trọng.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="thuong-hieu" class="relative overflow-hidden bg-den py-24 text-white">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_22%_15%,rgba(142,175,34,.38),transparent_32%),radial-gradient(circle_at_90%_75%,rgba(241,200,77,.22),transparent_30%)]"></div>
+      <div class="relative mx-auto grid max-w-7xl items-center gap-12 px-5 lg:grid-cols-2 lg:px-8">
+        <div class="fade-up">
+          <p class="text-sm font-black uppercase label text-la-200">Người bạn đồng hành đáng tin cậy</p>
+          <h2 class="mt-4 font-display text-4xl font-black tracking-tight sm:text-6xl">Thorakao - Người Bạn Đồng Hành Đáng Tin Cậy Từ Năm 1961</h2>
+          <p class="mt-7 text-xl font-medium leading-10 text-white/78">Chúng tôi thấu hiểu nỗi lo của bạn. Với hơn 60 năm kinh nghiệm, Thorakao chắt lọc tinh túy từ thảo dược dân gian như Bồ Kết, Tinh dầu Hoa Bưởi, mang lại liệu pháp chăm sóc tóc an toàn, lành tính và hiệu quả tuyệt đối.</p>
+          <div class="mt-9 grid gap-4 sm:grid-cols-3">
+            <div class="rounded-[1.6rem] bg-white/10 p-5"><svg class="h-8 w-8 text-vang" viewBox="0 0 512 512" fill="currentColor"><path d="M256 0l78.2 158.4L509 183.8 382.5 307.1 412.4 481 256 398.8 99.6 481l29.9-173.9L3 183.8l174.8-25.4L256 0z"/></svg><p class="mt-3 font-black">Di sản lâu đời</p></div>
+            <div class="rounded-[1.6rem] bg-white/10 p-5"><svg class="h-8 w-8 text-la-200" viewBox="0 0 576 512" fill="currentColor"><path d="M546.2 9.7C407.6 20.4 279.9 85.8 190.6 190.6 108.9 286.4 64 408.5 64 512h64c0-88.2 38.5-194.4 111.2-279.6C318.5 139.4 431.1 80.9 551.1 71.7l-4.9-62z"/></svg><p class="mt-3 font-black">Thảo dược Việt</p></div>
+            <div class="rounded-[1.6rem] bg-white/10 p-5"><svg class="h-8 w-8 text-vang" viewBox="0 0 512 512" fill="currentColor"><path d="M256 48l176 64v112c0 119.1-73.6 226.3-176 272C153.6 450.3 80 343.1 80 224V112l176-64zm97 171l-45-45-76 76-28-28-45 45 73 73 121-121z"/></svg><p class="mt-3 font-black">An toàn, lành tính</p></div>
+          </div>
+        </div>
+        <div class="fade-up rounded-[3rem] bg-kem p-5 shadow-strong">
+          <img src="https://thorakao.com/wp-content/uploads/2024/02/about4.png" alt="Hình ảnh giới thiệu chính thức của thương hiệu Thorakao" class="h-[520px] w-full rounded-[2.5rem] object-cover" />
+        </div>
+      </div>
+    </section>
+
+    <section id="quy-trinh" class="bg-kem py-24">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="fade-up mx-auto max-w-4xl text-center">
+          <p class="text-sm font-black uppercase label text-la-700">Kế hoạch chăm sóc rõ ràng</p>
+          <h2 class="mt-4 font-display text-4xl font-black tracking-tight text-den sm:text-6xl">Hành Trình Phục Hồi Tóc Chỉ Với 3 Bước Đơn Giản</h2>
+        </div>
+        <div class="mt-16 grid gap-8 lg:grid-cols-3">
+          <article class="fade-up rounded-[2.6rem] bg-white p-8 shadow-soft transition hover:-translate-y-2"><div class="grid h-80 place-items-center rounded-[2rem] bg-la-50"><img src="https://thorakao.com/wp-content/uploads/2024/11/5.png" alt="Dầu gội Hoa Bưởi Thorakao dùng cho bước làm sạch tóc" class="official-product h-72 w-full object-contain" /></div><span class="mt-7 grid h-16 w-16 place-items-center rounded-full bg-la-600 font-display text-2xl font-black text-white">1</span><h3 class="mt-5 text-2xl font-black">Làm Sạch <span class="text-la-700">(Gội)</span></h3><p class="mt-4 leading-8 text-den/70">Sử dụng dầu gội Bồ Kết/Hoa Bưởi Thorakao để làm sạch da đầu.</p></article>
+          <article class="fade-up rounded-[2.6rem] bg-white p-8 shadow-soft transition hover:-translate-y-2"><div class="grid h-80 place-items-center rounded-[2rem] bg-[#fff2c8]"><img src="https://thorakao.com/wp-content/uploads/2024/11/25.png" alt="Dầu gội xả 2 trong 1 Hoa Bưởi Thorakao dùng cho bước nuôi dưỡng tóc" class="official-product h-72 w-full object-contain" /></div><span class="mt-7 grid h-16 w-16 place-items-center rounded-full bg-den font-display text-2xl font-black text-white">2</span><h3 class="mt-5 text-2xl font-black">Nuôi Dưỡng <span class="text-la-700">(Xả)</span></h3><p class="mt-4 leading-8 text-den/70">Thoa kem xả hoặc dùng dòng gội xả để tóc mềm mượt từ gốc đến ngọn.</p></article>
+          <article class="fade-up rounded-[2.6rem] bg-white p-8 shadow-soft transition hover:-translate-y-2"><div class="grid h-80 place-items-center rounded-[2rem] bg-la-100"><img src="https://thorakao.com/wp-content/uploads/2024/11/92.png" alt="Serum tóc Bưởi Dừa Olive Thorakao dùng cho bước bảo vệ tóc" class="official-product h-72 w-full object-contain" /></div><span class="mt-7 grid h-16 w-16 place-items-center rounded-full bg-vang font-display text-2xl font-black text-den">3</span><h3 class="mt-5 text-2xl font-black">Bảo Vệ <span class="text-la-700">(Serum Tóc)</span></h3><p class="mt-4 leading-8 text-den/70">Dùng serum bưởi dừa olive để chăm sóc chân tóc, hỗ trợ giảm gãy rụng.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="san-pham" class="bg-white py-24">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="fade-up mx-auto max-w-4xl text-center">
+          <p class="text-sm font-black uppercase label text-la-700">Sản phẩm chính thức Thorakao</p>
+          <h2 class="mt-4 font-display text-4xl font-black tracking-tight text-den sm:text-6xl">Mua Ngay Hôm Nay Để Nhận Ưu Đãi</h2>
+          <p class="mt-5 text-lg font-medium leading-8 text-den/68">Bộ sản phẩm chăm sóc tóc lấy cảm hứng từ thảo dược Việt, phù hợp cho mái tóc cần phục hồi và nuôi dưỡng.</p>
+        </div>
+        <div class="mt-14 grid gap-8 lg:grid-cols-3">
+          <article class="fade-up group rounded-[2.8rem] bg-la-50 p-7 shadow-soft transition hover:-translate-y-2 hover:shadow-strong"><div class="grid h-96 place-items-center rounded-[2.2rem] bg-white"><img src="https://thorakao.com/wp-content/uploads/2024/11/5.png" alt="Chai Dầu gội Hoa Bưởi Thorakao 500ml chính hãng" class="official-product h-80 w-full object-contain transition group-hover:scale-105" /></div><h3 class="mt-7 text-2xl font-black">Dầu Gội Hoa Bưởi Thorakao</h3><p class="mt-3 leading-8 text-den/70">Làm sạch dịu nhẹ, lưu hương hoa bưởi thanh mát và hỗ trợ tóc mềm mượt tự nhiên.</p><div class="mt-5 flex items-center justify-between"><b class="font-display text-3xl text-la-700">95.000 VNĐ</b><span class="font-bold text-den/60">500 ml</span></div><button class="mt-6 w-full rounded-full bg-den px-6 py-4 font-black text-white transition hover:bg-la-700">Thêm Vào Giỏ Hàng</button></article>
+          <article class="fade-up group rounded-[2.8rem] bg-[#fff4d3] p-7 shadow-soft transition hover:-translate-y-2 hover:shadow-strong"><div class="grid h-96 place-items-center rounded-[2.2rem] bg-white"><img src="https://thorakao.com/wp-content/uploads/2024/11/1.png" alt="Chai Dầu Gội Bồ Kết Thorakao 750ml chính hãng" class="official-product h-80 w-full object-contain transition group-hover:scale-105" /></div><h3 class="mt-7 text-2xl font-black">Dầu Gội Bồ Kết Thorakao</h3><p class="mt-3 leading-8 text-den/70">Công thức bồ kết giúp tóc đen bóng, mềm mượt, sạch gàu và chắc khỏe hơn.</p><div class="mt-5 flex items-center justify-between"><b class="font-display text-3xl text-la-700">90.000 VNĐ</b><span class="font-bold text-den/60">750 ml</span></div><button class="mt-6 w-full rounded-full bg-den px-6 py-4 font-black text-white transition hover:bg-la-700">Thêm Vào Giỏ Hàng</button></article>
+          <article class="fade-up group rounded-[2.8rem] bg-la-50 p-7 shadow-soft transition hover:-translate-y-2 hover:shadow-strong"><div class="grid h-96 place-items-center rounded-[2.2rem] bg-white"><img src="https://thorakao.com/wp-content/uploads/2024/11/92.png" alt="Serum Tóc Bưởi Dừa Olive Thorakao 75ml chính hãng" class="official-product h-80 w-full object-contain transition group-hover:scale-105" /></div><h3 class="mt-7 text-2xl font-black">Serum Tóc Bưởi Dừa Olive</h3><p class="mt-3 leading-8 text-den/70">Tinh chất dưỡng tóc hỗ trợ phục hồi, giảm khô xơ và chăm sóc tóc từ gốc đến ngọn.</p><div class="mt-5 flex items-center justify-between"><b class="font-display text-3xl text-la-700">120.000 VNĐ</b><span class="font-bold text-den/60">75 ml</span></div><button class="mt-6 w-full rounded-full bg-den px-6 py-4 font-black text-white transition hover:bg-la-700">Thêm Vào Giỏ Hàng</button></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cam-nhan" class="bg-[linear-gradient(135deg,#f6fae9,#fff8e7)] py-24">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="fade-up mx-auto max-w-4xl text-center"><p class="text-sm font-black uppercase label text-la-700">Kết quả tích cực</p><h2 class="mt-4 font-display text-4xl font-black tracking-tight text-den sm:text-6xl">Tự Tin Tỏa Sáng Với Mái Tóc Chắc Khỏe</h2></div>
+        <div class="mt-14 grid gap-6 lg:grid-cols-3">
+          <figure class="fade-up rounded-[2.4rem] bg-white p-8 shadow-soft"><div class="text-2xl text-vang">★★★★★</div><blockquote class="mt-5 text-xl font-black leading-8">“Tóc tôi đã ngừng rụng hẳn chỉ sau 2 tuần!”</blockquote><figcaption class="mt-6 font-black text-la-700">Mai Anh</figcaption></figure>
+          <figure class="fade-up rounded-[2.4rem] bg-white p-8 shadow-soft"><div class="text-2xl text-vang">★★★★★</div><blockquote class="mt-5 text-xl font-black leading-8">“Hương thơm hoa bưởi thoang thoảng giúp tôi thư giãn mỗi ngày.”</blockquote><figcaption class="mt-6 font-black text-la-700">Ngọc Trâm</figcaption></figure>
+          <figure class="fade-up rounded-[2.4rem] bg-white p-8 shadow-soft"><div class="text-2xl text-vang">★★★★★</div><blockquote class="mt-5 text-xl font-black leading-8">“Lấy lại sự tự tin với mái tóc dày như thời con gái.”</blockquote><figcaption class="mt-6 font-black text-la-700">Chị Hương</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="relative overflow-hidden bg-den py-24 text-white">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(142,175,34,.42),transparent_42%)]"></div>
+      <div class="relative mx-auto max-w-5xl px-5 text-center lg:px-8">
+        <div class="fade-up rounded-[3rem] bg-white/10 p-9 shadow-strong ring-1 ring-white/10 backdrop-blur-xl sm:p-14">
+          <h2 class="font-display text-4xl font-black tracking-tight sm:text-6xl">Đừng Để Mái Tóc Yếu Đi Thêm Một Ngày Nào Nữa</h2>
+          <p class="mx-auto mt-7 max-w-3xl text-xl font-medium leading-10 text-white/78">Đừng để hóa chất tiếp tục phá hủy nang tóc của bạn dẫn đến hói đầu không thể phục hồi. Hãy để thiên nhiên chữa lành mái tóc của bạn ngay hôm nay.</p>
+          <a href="#san-pham" class="mt-9 inline-flex items-center justify-center rounded-full bg-vang px-8 py-4 font-black text-den shadow-strong transition hover:-translate-y-1 hover:bg-la-200">Bắt Đầu Hành Trình Chăm Sóc Tóc →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-[#0f120d] px-5 py-14 text-white lg:px-8">
+    <div class="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[1.25fr_.85fr_.9fr_.9fr]">
+      <div>
+        <img src="https://thorakao.com/wp-content/uploads/2024/02/Logo-Thorakao-Ngang-500-1.png" alt="Logo Thorakao màu trắng chính thức" class="h-14 w-auto object-contain" />
+        <p class="mt-5 max-w-md text-sm font-medium leading-7 text-white/60">Sản phẩm nuôi dưỡng da đầu và tóc ngay từ gốc. Được tin dùng bởi nhiều thế hệ phụ nữ Việt Nam.</p>
+        <div class="mt-6 flex gap-3">
+          <img src="https://thorakao.com/wp-content/uploads/2024/02/Facebook_logo_square-150x150.png" alt="Biểu tượng Facebook chính thức của Thorakao" class="h-11 w-11 rounded-xl object-contain" />
+          <img src="https://thorakao.com/wp-content/uploads/2024/02/logo-zalo-150x150.png" alt="Biểu tượng Zalo chính thức của Thorakao" class="h-11 w-11 rounded-xl object-contain" />
+        </div>
+      </div>
+      <div>
+        <h3 class="text-lg font-black">Công ty TNHH Sản Xuất Mỹ Phẩm Lan Hảo</h3>
+        <ul class="mt-5 space-y-4 text-sm font-medium text-white/65">
+          <li class="flex gap-3"><svg class="footer-svg" viewBox="0 0 576 512"><path d="M384 476.1L192 421.2 30.9 506.1C16.6 513.6 0 503.3 0 487.1V95.9c0-7.1 3.9-13.6 10.1-17L192 0l192 54.9L545.1 0C559.4-7.5 576 2.8 576 18.9v391.2c0 7.1-3.9 13.6-10.1 17L384 512v-35.9zM160 67.8L32 123.4v330.5l128-67.4V67.8zm224 376.4l128-59.7V58.1l-128 67.4v318.7z"/></svg><span>241bis Cách Mạng Tháng Tám, Phường 04, Quận 3, Tp. HCM</span></li>
+          <li class="flex gap-3"><svg class="footer-svg" viewBox="0 0 384 512"><path d="M97.3 507C-32.6 377.1-32.3 166.7 97.3 37c5.7-5.7 14.5-6.6 21.3-2.4l64.8 40.5c7.4 4.6 10.4 13.8 6.8 21l-32.4 81c-2.7 6.8-9.7 11.1-17.7 10.7l-55.8-5.6c-21.1 58.3-20.6 122.5 0 179.5l55.8-5.6c8-.4 15 3.9 17.7 10.7l32.4 81c3.6 7.2.6 16.4-6.8 21l-64.8 40.5c-6.8 4.2-15.6 3.3-21.3-2.3z"/></svg><span>02888873241</span></li>
+          <li class="flex gap-3"><svg class="footer-svg" viewBox="0 0 512 512"><path d="M502.3 190.8L327.4 338.6c-15.9 13.4-38.9 13.4-54.8 0L9.7 190.8C3.9 185.9 0 178.7 0 171V128c0-35.3 28.7-64 64-64h384c35.3 0 64 28.7 64 64v43c0 7.7-3.9 14.9-9.7 19.8zM0 215.6l237.1 199.7c11.1 9.4 27.7 9.4 38.8 0L512 215.6V384c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V215.6z"/></svg><span>info@thorakao.com</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-lg font-black">Về Thorakao</h3>
+        <ul class="mt-5 space-y-3 text-sm font-medium text-white/65"><li>Trang chủ</li><li>Giới thiệu</li><li>Tin tức</li><li>Liên hệ</li><li>Sản phẩm</li><li>Chính Sách Bảo Mật</li></ul>
+      </div>
+      <div>
+        <h3 class="text-lg font-black">Thông tin Thorakao:</h3>
+        <div class="mt-5 rounded-2xl bg-white p-4 shadow-soft">
+          <img src="https://thorakao.com/wp-content/uploads/2024/02/Bo-cong-thuong.png" alt="Biểu tượng thông báo Bộ Công Thương của Thorakao" class="w-full object-contain" />
+        </div>
+        <div class="mt-4 rounded-2xl bg-white p-4 shadow-soft">
+          <img src="https://thorakao.com/wp-content/uploads/2024/02/Hang-viet-nam-chat-luong.png" alt="Biểu tượng Hàng Việt Nam chất lượng cao của Thorakao" class="mx-auto h-24 w-auto object-contain" />
+        </div>
+      </div>
+    </div>
+    <div class="mx-auto mt-12 max-w-7xl border-t border-white/10 pt-6 text-sm text-white/45">© 2026 Thorakao. Được thiết kế như đồ án tốt nghiệp. Bảo lưu mọi quyền.</div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.fade-up').forEach((element) => observer.observe(element));
+  </script>
+</body>
+</html>
